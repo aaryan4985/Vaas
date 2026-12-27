@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="min-h-screen grid place-items-center bg-[#F7F1E3] p-6 text-center"><div><p className="mb-5 text-xs uppercase tracking-[.2em]">Error 404 / Karma not found</p><h1 className="serif text-5xl md:text-7xl">जिसे ढूँढ रहे हो,<br/>वह मोह माया है।</h1><Link href="/" className="btn btn-primary mt-9">Return to earthly matters</Link></div></main>}
