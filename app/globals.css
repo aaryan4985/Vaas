@@ -14,3 +14,6 @@ body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, s
 .btn-primary { background:var(--orange); color:#fff; border-color:var(--orange); }
 .ornament:before,.ornament:after { content:'✦'; padding:0 12px; color:var(--orange); }
 summary::-webkit-details-marker { display:none; }
+.office-section { background-color:#e9dbc0; background-image: radial-gradient(#792d3212 1px, transparent 1px); background-size: 12px 12px; border-top: 5px double #792D32; }
+.report-paper { position:relative; }
+.report-paper::after { content:'✳'; position:absolute; right:1.5rem; top:1.2rem; color:#D96827; font-size:1.4rem; }
